@@ -1,0 +1,5 @@
+segmento,clientes,taxa_churn_pct,mrr_total,mrr_perdido,mrr_recuperavel_15pct,mrr_recuperavel_30pct
+1. Alto risco (>60%) + Mensal,1039,72.09,85546.25,61458.35,9218.75,18437.5
+2. Onboarding crítico (0-6m) + Mensal,1413,55.2,78954.4,49681.3,7452.2,14904.39
+3. Fibra sem TechSupport nem OnlineSecurity,1765,55.01,151963.75,82817.75,12422.66,24845.32
+4. Electronic check + Mensal,1850,53.73,138730.55,77315.6,11597.34,23194.68
